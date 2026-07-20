@@ -39,7 +39,7 @@ Uma calculadora de Índice de Massa Corporal (IMC) feita em Python, com validaç
 ## ▶️ Como rodar
 
 1. Clone este repositório:
-git clone https://github.com/seu-usuario/nome-do-repositorio.git
+git clone https://github.com/julianasantos943/calculadora_imc.git
 2. Instale as dependências:
 pip install -r requirements.txt
 3. Execute o programa:
